@@ -1,1 +1,0 @@
-<center>dsg@tskoli.is</center>
