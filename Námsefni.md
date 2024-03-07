@@ -1,2 +1,7 @@
 ## Bland í poka fyrir Python hlutann
 * [Íslenzkt efni um Python](https://shsteindorsson.gitbook.io/med-verk/)
+* [https://www.tutorialspoint.com](https://www.tutorialspoint.com/python/index.htm)
+* [https://www.geeksforgeeks.org](https://www.geeksforgeeks.org/python-programming-language/)
+* [https://www.pythonforbeginners.com](https://www.pythonforbeginners.com/python-tutorial#google_vignette)
+* [Learn Python with Socratica](https://www.youtube.com/watch?v=bY6m6_IIN94&list=PLi01XoE8jYohWFPpC17Z-wWhPOSuh8Er-)
+* [Python Tutorial for Absolute Beginners #1](https://www.youtube.com/watch?v=Z1Yd7upQsXY)
