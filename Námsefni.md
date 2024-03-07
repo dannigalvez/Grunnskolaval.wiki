@@ -5,3 +5,5 @@
 * [https://www.pythonforbeginners.com](https://www.pythonforbeginners.com/python-tutorial#google_vignette)
 * [Learn Python with Socratica](https://www.youtube.com/watch?v=bY6m6_IIN94&list=PLi01XoE8jYohWFPpC17Z-wWhPOSuh8Er-)
 * [Python Tutorial for Absolute Beginners #1](https://www.youtube.com/watch?v=Z1Yd7upQsXY)
+
+## Bland í poka fyrir HTML/CSS hlutann
