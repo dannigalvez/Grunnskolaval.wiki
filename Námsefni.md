@@ -7,8 +7,9 @@
 * [Python Tutorial for Absolute Beginners #1](https://www.youtube.com/watch?v=Z1Yd7upQsXY)
 
 ###  Æfingaverkefni
-* [Æfing 1]()
-* [Æfing 2]()
-* [Æfing 3]()
+* [Æfing 1](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing0.pdf)
+* [Æfing 2](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing1.pdf)
+* [Æfing 3](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing2.pdf)
+
 
 ## Bland í poka fyrir HTML/CSS hlutann
