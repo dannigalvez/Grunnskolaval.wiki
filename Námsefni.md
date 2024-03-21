@@ -10,6 +10,8 @@
 * [Æfing 1](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing0.pdf)
 * [Æfing 2](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing1.pdf)
 * [Æfing 3](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing2.pdf)
+* [Æfing 4](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing3.pdf)
+* [Æfing 5](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing4.pdf)
 
 
 ## Bland í poka fyrir HTML/CSS hlutann
