@@ -14,7 +14,7 @@
 * [Æfing 5](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/_python_aefing4.pdf)
 
 
-## Bland í poka fyrir HTML/CSS hlutann
+## Bland í poka fyrir vefhlutann
 * [Wix.com](https://wix.com)
 
 ###  Æfingaverkefni
