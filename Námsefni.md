@@ -16,3 +16,6 @@
 
 ## Bland í poka fyrir HTML/CSS hlutann
 * [Wix.com](https://wix.com)
+
+###  Æfingaverkefni
+* [Æfing 1](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/vefhonnun.md)
