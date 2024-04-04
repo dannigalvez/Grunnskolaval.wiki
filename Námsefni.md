@@ -16,6 +16,8 @@
 
 ## Bland í poka fyrir vefhlutann
 * [Wix.com](https://wix.com)
+* [Grunnleiðbeiningar um notkun Wix - Wix/Learn](https://www.wix.com/learn/courses/web-design/build-your-website-with-the-wix-editor)
+* [Grunnleiðbeiningar um notkun Wix - Youtube](https://www.youtube.com/watch?v=b9vUty54mZI)
 
 ###  Æfingaverkefni
 * [Æfing 1](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/vefhonnun.md)
