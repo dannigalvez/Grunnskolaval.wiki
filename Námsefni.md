@@ -15,3 +15,4 @@
 
 
 ## Bland í poka fyrir HTML/CSS hlutann
+* [Wix.com](https://wix.com)
