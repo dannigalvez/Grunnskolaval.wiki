@@ -26,4 +26,5 @@
 * Sendu email ef nýju lagi er bætt við á ákveðinn playlista á Spotify
 * Sendu email ef nýtt lag er spilað á Spotify
 * Postaðu Instagram myndinni þinni á Facebook
-* Prófaðu annað sem þér dettur í hug
+* Postaðu Instagram færslunni þinni á X / Twitter
+* Prófaðu annað sem þér dettur í hug...
