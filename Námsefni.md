@@ -23,4 +23,4 @@
 * [Æfing 1](https://github.com/dannigalvez/Grunnskolaval/blob/main/verkefni/vefhonnun.md)
 
 ## Bland í poka fyrir Automation hlutann
-* Sendu email ef nýju lagi er bætt við á ákveðin playlista á spotify
+* Sendu email ef nýju lagi er bætt við á ákveðinn playlista á Spotify
